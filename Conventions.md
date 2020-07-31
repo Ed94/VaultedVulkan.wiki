@@ -1,7 +1,7 @@
-Vaulted Thermals uses a strict style convention for C++ that focuses on maximizing comprehensibility of the library implementation without necessarily needing to leave your IDE for the documentation.
+# Vaulted Thermals uses a strict style convention for C++ that focuses on maximizing comprehensibility of the library implementation without necessarily needing to leave your IDE for the documentation.
 
 
-The convention focuses on the following:
+## The convention focuses on the following:
 - Clear and concise naming: Mnemonics are avoided unless the names get outrageously long. 
 - Liberal use of contextual identifiers: Library was designed by just reading the name / scope of objects to get full context of their definition.
 - To be used in a modern environment: The implementation is not designed to be read on paper. It expects proper syntax highlighting and is designed to be used with code completion/content assist/code hinting.
@@ -9,3 +9,39 @@ The convention focuses on the following:
 - Ideal Visual Alignment of information: If related symbolic information within the implementation can be aligned for ease of legibility it will be.
 
 
+## Naming
+
+Macros: VT_Context_Name_Of_Macro
+
+Enums: ENameOfEnum
+
+Global Constants: UpperCamel
+Struct Members: UpperCamel
+Class Members:
+- Public: UpperCamel
+- Protected: lowerCamel
+- Private: lowerCamel
+
+Functions: UpperCamel
+Parameters: _lowerCamel
+
+Function Pointers: FPtr_NameOfFunction
+
+Type Naming: UpperCamel
+
+## Pointer Indirection
+- All indirections greater than 1 must be at least type wrapped or a struct wrap.
+(Example: using VoidPtr = void*; PtrVoid* pointerArray; or struct Fields { char* Name; char* Date; }; Fields* fieldsArray; )
+- If using const on an indrection of greater than 1, it must also be type wrapped.
+
+## Referencing Preferred
+
+If possible, a reference will be used over a pointer indirection. The only case for using pointer indirection is for parameters or members that are intended to hold optional data or arrays of data.
+
+## Compile-Time Deduction Preferred over Preprocessor deduction.
+
+If its possible to use constant expressions or templates in place of preprocessor macros they will be used.
+
+Exceptions:
+- Defining library use options that would "uglify" the implementation if Macros were not used.
+(Example: Omitting entire sections of implementation from being defined, this is quite egregious in template implementation as compared to macros)
