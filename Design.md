@@ -30,3 +30,6 @@ Vault_05-8 contain object-oriented designed implementation.
 - Structures not defined by Vulkan_API will be able to hold member instances of either Vulkan API Objects, or other non-Vulkan_API structures (Depends on the vault level, Vault_05 for example can only hold Vulkan-API defined instances)
 - Constructors/Destructors, member definitions, and operator overloads will be defined.
 
+## The organization and order of both the files and the wrapped structures may not follow according to the Vulkan-API specification.
+
+The specification has major sections and subsections for how it organizes the information related to functionality and the objects used within the API. However due to these sections cross referencing definitions, and there being an implicit but clear hierarchy of object dependency, the library will organize Vulkan-API structures in nested definitions based on the interpreted hierarchy and in contexts that they may not have been originally specified in. If its been found that an interpretation goes against the actual use of Vulkan's design of the implementation / structure definitions, they will be refactored to correct the mistake.
