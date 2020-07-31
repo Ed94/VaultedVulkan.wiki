@@ -21,3 +21,12 @@ By default only the vaults that do not have a direct runtime memory cost are ena
 
 Vault_00 is not designed to be used directly as its intended for use as a backed implementation for the other vaults. This includes platform detection, and helper templates/structure definitions that help define the proper implementation with less redundancies.
 
+Vault_01-04 contain procedural designed implementation, following closer to the C-API style:
+- No structures other than those defined by the Vulkan-API are defined with their own additional objects within them. 
+- No structures contain member function definitions. There are also no constructors or destructors. 
+- Structures not defined by the Vulkan-API only serve as an explicit typed namespace for related definitions.
+
+Vault_05-8 contain object-oriented designed implementation. 
+- Structures not defined by Vulkan_API will be able to hold member instances of either Vulkan API Objects, or other non-Vulkan_API structures (Depends on the vault level, Vault_05 for example can only hold Vulkan-API defined instances)
+- Constructors/Destructors, member definitions, and operator overloads will be defined.
+
