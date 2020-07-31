@@ -13,7 +13,7 @@ There will be a macro option to use a smaller namespace: VT.
 
 ## Implementation is vaulted
 
-The vaults define explicit implementation contexts that each have their own level of abstract in the wrapping away from the traditional Vulkan-C-API.
+The vaults define explicit implementation contexts that each have their own level of abstraction in wrapping away from the traditional Vulkan-C-API.
 
 These serve to make it easier for users to distinguish and make use of only the implementation the desire from the library in a clean easy manage way.
 
