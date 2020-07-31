@@ -33,3 +33,11 @@ Vault_05-8 contain object-oriented designed implementation.
 ## The organization and order of both the files and the wrapped structures may not follow according to the Vulkan-API specification.
 
 The specification has major sections and subsections for how it organizes the information related to functionality and the objects used within the API. However due to these sections cross referencing definitions, and there being an implicit but clear hierarchy of object dependency, the library will organize Vulkan-API structures in nested definitions based on the interpreted hierarchy and in contexts that they may not have been originally specified in. If its been found that an interpretation goes against the actual use of Vulkan's design of the implementation / structure definitions, they will be refactored to correct the mistake.
+
+## All Vulkan-API definitions are wrapped.
+
+There is no exposed Vulkan C-API functionality intended to be used by the user of this library, with the library. All the macros, enumerations, structures, functions, type definitions, etc that are used, have been wrapped. This is done with the implementation of the Vault_01 namespace. Which is then built upon in the rest of the vaults for the rest of the implementation.
+
+The reason for doing so is to provide a all encompassing replacement interface to the traditional Vulkan C or C++ API, without any cost.
+
+This is done without worry as if any correlation with the original API is desired, simply looking for the wrapped definition in the library will have a direct link to the original specification definition the wrapped version represents.
