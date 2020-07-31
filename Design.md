@@ -15,7 +15,7 @@ There will be a macro option to use a smaller namespace: VT.
 
 The vaults define explicit implementation contexts that each have their own level of abstraction in wrapping away from the traditional Vulkan-C-API.
 
-These serve to make it easier for users to distinguish and make use of only the implementation the desire from the library in a clean easy manage way.
+These serve to make it easier for users to distinguish and make use of only the implementation they desire from the library in a clean and easy to manage way.
 
 By default only the vaults that do not have a direct runtime memory cost are enabled. These are Vaults: 00, 01, 02, 03, 05, 06, 07.
 
