@@ -15,7 +15,7 @@ Macros: VT_Context_Name_Of_Macro
 
 Enums: ENameOfEnum
 
-Global Constants: UpperCamel
+Global Constants or Variables: UpperCamel
 
 Struct Members: UpperCamel
 
@@ -24,9 +24,12 @@ Class Members:
 - Protected: lowerCamel
 - Private: lowerCamel
 
-Functions: UpperCamel
+Functions names: UpperCamel
 
-Parameters: _lowerCamel
+Function Parameter names: _lowerCamel
+
+Function stack variable names: lowerCamel
+Function static variable names: _UpperCamel
 
 Function Pointers: FPtr_NameOfFunction
 
