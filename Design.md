@@ -1,4 +1,4 @@
-## By default header only.
+## Default header only.
 
 Future versions will contain ease of use implementation for testing / bootstrapping a working implementation of a Vulkan instance. Because of this, there will be optional includes down the line containing static and dynamic allocation specifications so that these objects do not have to be defined by the user.
 
