@@ -1,3 +1,5 @@
-1:1 Vulkan C-API Wrapper Namespace.
+1:1 Vulkan C-API Wrapper Namespace:
 
-The only extra definitions are helper structures.
+- Structs are wrapped in struct namespace for their related class of functionality.
+- All functionality are defined as static members within these struct namespaces.
+- The only extra definitions are helper structures / functionality for library use or aid in producing the library.
