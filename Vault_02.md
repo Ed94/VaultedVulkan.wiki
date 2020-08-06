@@ -1,6 +1,8 @@
 Repetitive functionality wrapping.
 
-EStructureTypes/ETypes for relevant structures are auto set.
+- EStructureTypes/ETypes for relevant structures are auto set.
 
-Some ease of use functionality provided.
+- Some ease of use functionality provided.
+
+- Preset defined value variants of Vulkan structures provided.
 
