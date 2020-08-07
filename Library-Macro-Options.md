@@ -1,6 +1,6 @@
 VT_Option__Use_Short_Namespace:
 
-Allows you to specify the library to use a shorthand version of the namespaces.
+Allows you to specify the library to use a shorthand version of the main namespace.
 
 
 
