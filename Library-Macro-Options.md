@@ -1,10 +1,19 @@
 VT_Option__Use_Short_Namespace:
+
 Allows you to specify the library to use a shorthand version of the namespaces.
 
+
+
 Bootstrap Vaults Opening: 
+
 VT_Vault_3_Open
+
 VT_Vault_6_Open
 
+
+
 Inlining; Use inlining keyword for functions that may benefit from it. Currently not implemented.
+
 VT_Option__Use_Inline_Hinting: Use inline
+
 VT_Option__Use_Forced_Inlining: Use "always inlining" or __forceinline.
