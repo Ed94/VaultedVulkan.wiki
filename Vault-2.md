@@ -6,3 +6,6 @@ Repetitive functionality wrapping.
 
 - Preset defined value variants of Vulkan structures provided.
 
+
+Namespace: V1
+
