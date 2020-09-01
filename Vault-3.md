@@ -1,8 +1,7 @@
-Bootstrapping:
+Objected-Oriented Wrap
 
-- Has ready to go defined configurations for bootstrapping the library for a project.
-- Requires use of the cpp files. (Vault must also be "opened" using the associated macro: VT_Vault_3_Open)
-
-
+    Not 1:1 with C-API, but its not very cumbersome. (Uses V2, V1)
+    All Vulkan derived objects keep a reference (pointer) to the components used for its management (lots of cross-referencing).
+    Objects designed directly reflect immediate interpretation from specification, not aimed towards a specific workload.
 
 Namespace: V3
