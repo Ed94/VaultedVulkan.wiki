@@ -1,9 +1,6 @@
-Objected-Oriented Wrap
+Object-Oriented Bootstrapped Backend
 
-- Not 1:1 with C-API, but its not very cumbersome.
-- All Vulkan derived objects keep a reference (pointer) to the components used for its management (lots of cross-referencing).
-- Objects designed directly reflect immediate interpretation from specification, not aimed towards a specific workload.
-
-
+- Provides a minimal backend to get work started with vulkan.
+- Requires VT_V4_Setup_Implementation to be be defined in a cpp with the libray include to have static allocations required.
 
 Namespace: V4
