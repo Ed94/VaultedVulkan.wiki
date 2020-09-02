@@ -12,7 +12,7 @@
 `#define VT_Option__Use_Custom_Containers`
 
 `using Deque        = YourContainerHere`
-`using DynamicArray = YourCOntainerHere`
+`using DynamicArray = YourContainerHere`
 
 `Vault 4 Use:`
 
