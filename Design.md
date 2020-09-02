@@ -11,24 +11,17 @@ This library is not designed for use in old compilers. I have no desire to add o
 
 There will be a macro option to use a smaller namespace: VT.
 
-## Implementation is vaulted
+## Implementation is Vaulted
 
 The vaults define explicit implementation contexts that each have their own level of abstraction in wrapping away from the traditional Vulkan-C-API.
 
 These serve to make it easier for users to distinguish and make use of only the implementation they desire from the library in a clean and easy to manage way.
 
-By default only the vaults that do not have a direct runtime memory cost are enabled. These are Vaults: 00, 01, 02, 03, 05, 06, 07.
+By default only the vaults that do not have a direct runtime memory cost are enabled. These are Vaults: 0, 1, 2, and 3.
 
-Vault_00 is not designed to be used directly as its intended for use as a backed implementation for the other vaults. This includes platform detection, and helper templates/structure definitions that help define the proper implementation with less redundancies.
+Vault_0 is not designed to be used directly as its intended for use as a backed implementation for the other vaults. This includes platform detection, and helper templates/structure definitions that help define the proper implementation with less redundancies.
 
-Vault_01-04 contain procedural designed implementation, following closer to the C-API style:
-- No structures other than those defined by the Vulkan-API are defined with their own additional objects within them. 
-- No structures contain member function definitions. There are also no constructors or destructors. 
-- Structures not defined by the Vulkan-API only serve as an explicit typed namespace for related definitions.
-
-Vault_05-8 contain object-oriented designed implementation. 
-- Structures not defined by Vulkan_API will be able to hold member instances of either Vulkan API Objects, or other non-Vulkan_API structures (Depends on the vault level, Vault_05 for example can only hold Vulkan-API defined instances)
-- Constructors/Destructors, member definitions, and operator overloads will be defined.
+(See wiki pages related to vaults 1-4 for their information).
 
 ## The organization and order of both the files and the wrapped structures may not follow according to the Vulkan-API specification.
 
