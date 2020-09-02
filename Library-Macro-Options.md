@@ -1,19 +1,27 @@
-VT_Option__Use_Short_Namespace:
-
-Allows you to specify the library to use a shorthand version of the main namespace.
+Todo: Needs to be filled out... (The options possible
 
 
+Long namespace: #define VT_Option__Use_Long_Namespace
 
-Bootstrap Vaults Opening: 
+Inlining:
+VT_Option__Use_Inline_Hinting
+VT_Option__Use_Forced_Inlining
 
-- VT_Vault_3_Open
+STL Exceptions (Note: right now the library does not STL exceptions but may in the future...):
+VT_Option__Use_STL_Exceptions
 
-- VT_Vault_6_Open
+Defining your own containers:
 
+#define VT_Option__Use_Custom_Containers
 
+using Deque        = YourContainerHere
+using DynamicArray = YourCOntainerHere
 
-Inlining; Use inlining keyword for functions that may benefit from it. Currently not implemented.
+Vault 4 Use:
 
-- VT_Option__Use_Inline_Hinting: Use inline
+In a cpp file, include VaultedThermals.hpp with the following way:
 
-- VT_Option__Use_Forced_Inlining: Use "always inlining" or __forceinline.
+#define VT_V4_Setup_Implementation
+#include "VaultedThermals.hpp
+
+This will drop into your project the necessary implementation for the instantiated
