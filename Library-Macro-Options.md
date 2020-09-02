@@ -1,6 +1,3 @@
-Todo: Needs to be filled out... (The options possible
-
-
 `Long namespace: #define VT_Option__Use_Long_Namespace`
 
 `Inlining:`
