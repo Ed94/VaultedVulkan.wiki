@@ -29,6 +29,7 @@ Functions names: UpperCamel
 Function Parameter names: _lowerCamel
 
 Function stack variable names: lowerCamel
+
 Function static variable names: _UpperCamel
 
 Function Pointers: FPtr_NameOfFunction
