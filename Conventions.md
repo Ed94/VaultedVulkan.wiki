@@ -40,7 +40,7 @@ Type Naming: UpperCamel
 
 - All indirections greater than 1 must be at least type wrapped or a struct wrap.
 (Example: using VoidPtr = void*; PtrVoid* pointerArray; or struct Fields { char* Name; char* Date; }; Fields* fieldsArray; )
-- If using const on an indrection of greater than 1, it must also be type wrapped.
+- If using const on an indirection of greater than 1, it must also be type wrapped.
 
 ## Referencing Preferred
 
