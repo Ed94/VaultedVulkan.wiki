@@ -17,7 +17,7 @@ The vaults define explicit implementation contexts that each have their own leve
 
 These serve to make it easier for users to distinguish and make use of only the implementation they desire from the library in a clean and easy to manage way.
 
-By default only vaulted 1-3 are defined. To have vault 4 available the VT_Open_Vault_4 macro must be defined before including the library in a desired header. VT_V4_Setup_Implementation must also be defined in a cpp file with the library included once again for V4 to compile.
+By default only vaults 1-3 are defined. To have vault 4 available the VT_Open_Vault_4 macro must be defined before including the library in a desired header. VT_V4_Setup_Implementation must also be defined in a cpp file with the library included once again for V4 to compile.
 
 Vault_0 is not designed to be used directly as its intended for use as a backed implementation for the other vaults. This includes platform detection, and helper templates/structure definitions that help define the proper implementation with less redundancies.
 
