@@ -7,9 +7,9 @@ Eventually if I hold interest in maintaining the library in the following years,
 
 This library is not designed for use in old compilers. I have no desire to add or hold back the implementation design of the library to those standards. I will add a section to the conventions for how to to make / manage a different C++ standard (such as 03, 11, 14, etc) if anyone would like to do so (currently not done).
 
-## Namespace: VaultedThermals
+## Namespace: VT
 
-There will be a macro option to use a smaller namespace: VT.
+There will be a macro option to use a longer namespace: VaultedThermals.
 
 ## Implementation is Vaulted
 
@@ -31,6 +31,6 @@ The specification has major sections and subsections for how it organizes the in
 
 There is no exposed Vulkan C-API functionality intended to be used by the user of this library, with the library. All the macros, enumerations, structures, functions, type definitions, etc that are used, have been wrapped. This is done with the implementation of the Vault_01 namespace. Which is then built upon in the rest of the vaults for the rest of the implementation.
 
-The reason for doing so is to provide a all encompassing replacement interface to the traditional Vulkan C or C++ API, without any cost.
+The reason for doing so is to provide a all encompassing replacement interface to the traditional Vulkan C or C++ API, with minimal to hopefully no cost (there is no such thing as zero-cost abstraction).
 
 This is done without worry as if any correlation with the original API is desired, simply looking for the wrapped definition in the library will have a direct link to the original specification definition the wrapped version represents.
