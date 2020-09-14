@@ -16,19 +16,20 @@
 
 #### Visual Studio Code Setup
 
-**Open visual studio code and navigate to the extensions view:**
-[img](https://i.imgur.com/R2HJm2d.png)
+**Open visual studio code and navigate to the extensions view:**   
+![img](https://i.imgur.com/R2HJm2d.png)  
 [Gif](https://i.imgur.com/S9O15A0.gif)
 
-**Add the following cmake extensions:** 
-![cmake extensions](https://i.imgur.com/3OfsB5B.png)
-![Cmake extensions](https://i.imgur.com/4wflypY.gif)
+**Add the following cmake extensions:**   
+![cmake extensions](https://i.imgur.com/3OfsB5B.png)   
+[Gif](https://i.imgur.com/4wflypY.gif)
 
 **If you want to use git from vs code, add the following extension:**   
 ![vscode git](https://i.imgur.com/bB3VD8E.gif)
 
 **Clone the vaulted thermals repository within vs code. Open the folder to the repository and we need to initialize/update the submodules:**   
-![git clone and submodule init](https://i.imgur.com/88qDJsu.gif)
+![img clone](https://i.imgur.com/JDtyDvu.png)   
+[Gif](https://i.imgur.com/88qDJsu.gif)
 
 **From here use open to the guides folder at and the editor should appear in the following state:**   
 ![guides folder](https://i.imgur.com/4VWdJr2.gif)
