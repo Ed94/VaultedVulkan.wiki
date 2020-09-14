@@ -16,8 +16,9 @@
 
 #### Visual Studio Code Setup
 
-**Open visual studio code and navigate to the extensions view:**   
-<img src="https://i.imgur.com/S9O15A0.gif" alt="vs code extension view" width="1000">
+**Open visual studio code and navigate to the extensions view:**
+[img](https://i.imgur.com/R2HJm2d.png)
+[Gif](https://i.imgur.com/S9O15A0.gif)
 
 **Add the following cmake extensions:** 
 ![cmake extensions](https://i.imgur.com/3OfsB5B.png)
