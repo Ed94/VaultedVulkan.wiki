@@ -38,14 +38,18 @@
 
 [Gif](https://i.imgur.com/88qDJsu.gif)
 
-**From here go to the guides folder by pressing file->open folder at and the editor should appear in the following state:**   
+**From here go to the guides folder by pressing file->open folder:**   
 ![img](https://i.imgur.com/qGWQUmJ.png)   
+![img](https://i.imgur.com/enEYbK7.png)
 **Don't forget to allow configuration:**  
-![img](https://i.imgur.com/8I5vEx8.png) 
+![img](https://i.imgur.com/8I5vEx8.png)   
 [Gif](https://i.imgur.com/4VWdJr2.gif)
 
-**Set your build target, and then build:**   
-![building](https://i.imgur.com/Xua4T54.gif)
+**Set your build target, and then build:**  
+![img](https://i.imgur.com/lVkp74H.png)
+![img](https://i.imgur.com/HP9hqXg.png)
+![img](https://i.imgur.com/SyAQK7f.png)   
+[Gif](https://i.imgur.com/Xua4T54.gif)
 
 **Your good to go! Select your executable and run!:**
 ![Done!](https://i.imgur.com/jtq1B10.gif)
