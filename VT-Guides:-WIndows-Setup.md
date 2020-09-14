@@ -35,8 +35,5 @@
 **Allow cmake to configure:**   
 ![cmake allow config](https://i.imgur.com/FuEb8AM.gif)
 
-**Add the guides folder to the workspace (were making a workspace implicitly by doing so as well):**   
-![vscode guides ws](https://i.imgur.com/GGtEdL9.gif)
-
-**Save the workspace:**   
-![ws save](https://i.imgur.com/Bt4IXT4.gif)
+**The main repository is now setup to be used, now we need to change focus to guides folder:**   
+![vs code switch to guides](https://i.imgur.com/cFpfbVm.gif)
