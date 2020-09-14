@@ -32,24 +32,26 @@
 ![img](https://i.imgur.com/rJOVLZ6.png)
 
 **Open the folder to the repository and we need to initialize/update the submodules:**  
-![img](https://i.imgur.com/CJW5f0A.png)
-![img](https://i.imgur.com/3o39KrY.png)
+![img](https://i.imgur.com/CJW5f0A.png)   
+![img](https://i.imgur.com/3o39KrY.png)   
 ![img](https://i.imgur.com/G7WGAVV.png)   
 
 [Gif](https://i.imgur.com/88qDJsu.gif)
 
 **From here go to the guides folder by pressing file->open folder:**   
 ![img](https://i.imgur.com/qGWQUmJ.png)   
-![img](https://i.imgur.com/enEYbK7.png)
+![img](https://i.imgur.com/enEYbK7.png)   
 **Don't forget to allow configuration:**  
 ![img](https://i.imgur.com/8I5vEx8.png)   
 [Gif](https://i.imgur.com/4VWdJr2.gif)
 
-**Set your build target, and then build:**  
-![img](https://i.imgur.com/lVkp74H.png)
-![img](https://i.imgur.com/HP9hqXg.png)
+**Set your build target, and then build:**   
+![img](https://i.imgur.com/lVkp74H.png)   
+![img](https://i.imgur.com/HP9hqXg.png)   
 ![img](https://i.imgur.com/SyAQK7f.png)   
 [Gif](https://i.imgur.com/Xua4T54.gif)
 
-**Your good to go! Select your executable and run!:**
+**Your good to go! Select your executable and run!:**   
+![img](https://i.imgur.com/yPxqDU3.png)   
+![img](https://i.imgur.com/vrnXfg5.png)   
 ![Done!](https://i.imgur.com/jtq1B10.gif)
