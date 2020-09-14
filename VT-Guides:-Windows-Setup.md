@@ -7,8 +7,9 @@
 ![Powershell start](https://i.imgur.com/iOH3crx.png)
 ![scoop install command](https://i.imgur.com/TnpNXtK.gif)
 
-**Now use scoop to install cmake and ninja:**   
+**Now use scoop to install cmake, ninja, and vulkan:**   
 <img src="https://i.imgur.com/sYr6kol.png" alt="scoop cmake and ninja" width="1000">
+![img](https://i.imgur.com/bfW6S0C.png)
 
 **For visual studio go to [code.visualstudio.com](https://code.visualstudio.com/) and download/install the latest stable build, or use scoop:**   
 ![scoopbuckets](https://i.imgur.com/Jy76erf.png)
