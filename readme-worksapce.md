@@ -18,5 +18,5 @@ Open up powershell:
 
 ![Powershell start](https://i.imgur.com/iOH3crx.png)
 
-<img src="https://i.imgur.com/kmfRfJD.gif" alt="scoop powershell copy paste" width="700">
+<img src="https://i.imgur.com/kmfRfJD.gif" alt="scoop powershell copy paste" width="1000">
 
