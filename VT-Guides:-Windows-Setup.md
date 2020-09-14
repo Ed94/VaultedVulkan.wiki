@@ -26,10 +26,7 @@
 **If you want to use git from vs code, add the following extension:**   
 ![vscode git](https://i.imgur.com/bB3VD8E.gif)
 
-**Clone the vaulted thermals repository within vs code:**   
-![VS code clone VT](https://i.imgur.com/MEEKDl6.gif)
-
-**Open the folder to the repository and we need to initialize/update the submodules:**   
+**Clone the vaulted thermals repository within vs code. Open the folder to the repository and we need to initialize/update the submodules:**   
 ![git clone and submodule init](https://i.imgur.com/88qDJsu.gif)
 
 **From here use open to the guides folder at and the editor should appear in the following state:**   
