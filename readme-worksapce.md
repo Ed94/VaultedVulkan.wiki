@@ -20,3 +20,7 @@ Open up powershell:
 
 <img src="https://i.imgur.com/kmfRfJD.gif" alt="scoop powershell copy paste" width="1000">
 
+For visual studio go to [code.visualstudio.com](https://code.visualstudio.com/) and download/install the latest stable build, or use scoop:
+
+
+
