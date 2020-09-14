@@ -8,8 +8,13 @@ These are set of guides for learning how to use the library.
 
 #### Windows
 
-In order to make installing the depencies easy, [Scoop](https://scoop.sh/) will be used to aquire cmake. 
+In order to make installing the depencies easy, [Scoop](https://scoop.sh/) will be used to acquire cmake. 
 
 Head on to [scoop.sh](https://scoop.sh/) and navigate to the bottom of the page where install instructions for scoop are located:
 
 <img src="https://i.imgur.com/ojAYsNx.gif" alt="scoop-page" width="700">
+
+Open up powershell:
+
+![Powershell start](https://i.imgur.com/iOH3crx.png)
+
