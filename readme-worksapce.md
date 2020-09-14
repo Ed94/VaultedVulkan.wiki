@@ -30,3 +30,6 @@ For visual studio go to [code.visualstudio.com](https://code.visualstudio.com/) 
 
 Open visual studio code and navigate to the extensions view:
 <img src="https://i.imgur.com/S9O15A0.gif" alt="vs code extension view" width="1000">
+
+Add the cmake extensions:
+![Cmake extensions](https://i.imgur.com/4wflypY.gif)
