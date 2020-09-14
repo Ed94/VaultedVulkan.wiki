@@ -5,8 +5,7 @@
 
 **Open up powershell:**   
 ![Powershell start](https://i.imgur.com/iOH3crx.png)
-
-<img src="https://i.imgur.com/kmfRfJD.gif" alt="scoop powershell copy paste" width="1000">
+![scoop install command](https://i.imgur.com/TnpNXtK.gif)
 
 **Now use scoop to install cmake and ninja:**   
 <img src="https://i.imgur.com/sYr6kol.png" alt="scoop cmake and ninja" width="1000">
