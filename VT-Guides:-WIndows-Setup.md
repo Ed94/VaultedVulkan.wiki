@@ -37,3 +37,6 @@
 
 **Set your build target, and then build:**   
 ![building](https://i.imgur.com/Xua4T54.gif)
+
+**Your good to go! Select your executable and run!:**
+![Done!](https://i.imgur.com/jtq1B10.gif)
