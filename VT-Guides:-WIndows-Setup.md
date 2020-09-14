@@ -29,11 +29,8 @@
 **Clone the vaulted thermals repository within vs code:**   
 ![VS code clone VT](https://i.imgur.com/MEEKDl6.gif)
 
-**From here use the pop up to open the folder where the repository is at and the repository should appear in the following state:**   
-![repo opened vscode](https://i.imgur.com/sSweaXG.png)
+**From here use open to the guides folder at and the editor should appear in the following state:**   
+![repo opened vscode](https://i.imgur.com/dGGXf9j.gif)
 
 **Allow cmake to configure:**   
 ![cmake allow config](https://i.imgur.com/FuEb8AM.gif)
-
-**The main repository is now setup to be used, now we need to change focus to guides folder:**   
-![vs code switch to guides](https://i.imgur.com/cFpfbVm.gif)
