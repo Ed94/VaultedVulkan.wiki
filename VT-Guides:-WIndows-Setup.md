@@ -26,5 +26,11 @@ Add the following cmake extensions:
 If you want to use git from vs code, add the following extension:   
 ![vscode git](https://i.imgur.com/bB3VD8E.gif)
 
-Clone the vaulted thermals repository within vs code:
+Clone the vaulted thermals repository within vs code:   
 ![VS code clone VT](https://i.imgur.com/MEEKDl6.gif)
+
+From here use the pop up to open the folder where the repository is at and the repository should appear in the following state:   
+![repo opened vscode](https://i.imgur.com/sSweaXG.png)
+
+Allow cmake to configure:   
+~[cmake allow config](https://i.imgur.com/FuEb8AM.gif)
