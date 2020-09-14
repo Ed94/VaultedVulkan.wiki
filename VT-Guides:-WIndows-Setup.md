@@ -33,9 +33,7 @@
 ![git clone and submodule init](https://i.imgur.com/88qDJsu.gif)
 
 **From here use open to the guides folder at and the editor should appear in the following state:**   
-![repo opened vscode](https://i.imgur.com/dGGXf9j.gif)
-
-
+![guides folder](https://i.imgur.com/4VWdJr2.gif)
 
 **Allow cmake to configure:**   
 ![cmake allow config](https://i.imgur.com/FuEb8AM.gif)
