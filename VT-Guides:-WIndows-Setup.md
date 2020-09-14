@@ -35,5 +35,5 @@
 **From here use open to the guides folder at and the editor should appear in the following state:**   
 ![guides folder](https://i.imgur.com/4VWdJr2.gif)
 
-**Allow cmake to configure:**   
-![cmake allow config](https://i.imgur.com/FuEb8AM.gif)
+**Set your build target, and then build:**   
+![building](https://i.imgur.com/Xua4T54.gif)
