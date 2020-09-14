@@ -29,8 +29,13 @@
 **Clone the vaulted thermals repository within vs code:**   
 ![VS code clone VT](https://i.imgur.com/MEEKDl6.gif)
 
+**Open the folder to the repository and we need to initialize/update the submodules:**   
+
+
 **From here use open to the guides folder at and the editor should appear in the following state:**   
 ![repo opened vscode](https://i.imgur.com/dGGXf9j.gif)
+
+
 
 **Allow cmake to configure:**   
 ![cmake allow config](https://i.imgur.com/FuEb8AM.gif)
