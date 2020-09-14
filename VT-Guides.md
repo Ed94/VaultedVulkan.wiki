@@ -4,6 +4,6 @@ In the guides directory:
 
 <img src="https://i.imgur.com/sMRnKBK.png" alt="guide-directory-pic" width="700">
 
-There will be a getting started readme that will explain how to setup the guides directory with cmake, and visual studio code.
+There will be a getting started readme that will explain how to setup the guides directory with [CMake](https://cmake.org/), and [Visual Studio Code](https://code.visualstudio.com/).
 
 Its assumed that git is installed (your on github after all), if not github has a nice [guide](https://docs.github.com/en/github/getting-started-with-github/set-up-git) on how to get that going.
