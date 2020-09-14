@@ -30,7 +30,7 @@
 ![VS code clone VT](https://i.imgur.com/MEEKDl6.gif)
 
 **Open the folder to the repository and we need to initialize/update the submodules:**   
-
+![git clone and submodule init](https://i.imgur.com/88qDJsu.gif)
 
 **From here use open to the guides folder at and the editor should appear in the following state:**   
 ![repo opened vscode](https://i.imgur.com/dGGXf9j.gif)
