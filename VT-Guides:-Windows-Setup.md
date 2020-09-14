@@ -20,7 +20,8 @@
 **Open visual studio code and navigate to the extensions view:**   
 <img src="https://i.imgur.com/S9O15A0.gif" alt="vs code extension view" width="1000">
 
-**Add the following cmake extensions:**   
+**Add the following cmake extensions:** 
+![cmake extensions](https://i.imgur.com/3OfsB5B.png)
 ![Cmake extensions](https://i.imgur.com/4wflypY.gif)
 
 **If you want to use git from vs code, add the following extension:**   
