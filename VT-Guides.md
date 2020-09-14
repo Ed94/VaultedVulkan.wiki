@@ -1,0 +1,9 @@
+These are a set of walk-through guides for getting started with the library.
+
+In the guides directory:
+
+<img src="https://i.imgur.com/sMRnKBK.png" alt="guide-directory-pic" width="700">
+
+There will be a getting started readme that will explain how to setup the guides directory with cmake, and visual studio code.
+
+Its assumed that git is installed (your on github after all), if not github has a nice[https://docs.github.com/en/github/getting-started-with-github/set-up-git](guide) on how to get that going.
