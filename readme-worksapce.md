@@ -22,6 +22,6 @@ Open up powershell:
 
 For visual studio go to [code.visualstudio.com](https://code.visualstudio.com/) and download/install the latest stable build, or use scoop:
 
-[scoopbuckets](https://i.imgur.com/JDr0MeV.png)
+![scoopbuckets](https://i.imgur.com/Jy76erf.png)
 
-
+![scoop vscode](https://i.imgur.com/mrxT8mh.png)
