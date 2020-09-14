@@ -6,7 +6,7 @@ These are set of guides for learning how to use the library.
 
 ### Installation CMake / Visual Studio Code
 
-Windows
+[Windows](https://github.com/Ed94/VaultedThermals/wiki/VT-Guides:-WIndows-Setup)
 
 Linux 
 
