@@ -20,6 +20,10 @@ Open up powershell:
 
 <img src="https://i.imgur.com/kmfRfJD.gif" alt="scoop powershell copy paste" width="1000">
 
+Now use scoop to install cmake and ninja:
+
+<img src="https://i.imgur.com/sYr6kol.png" alt="scoop cmake and ninja" width="1000">
+
 For visual studio go to [code.visualstudio.com](https://code.visualstudio.com/) and download/install the latest stable build, or use scoop:
 
 ![scoopbuckets](https://i.imgur.com/Jy76erf.png)
