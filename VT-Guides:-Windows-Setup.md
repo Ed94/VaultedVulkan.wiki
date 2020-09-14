@@ -32,11 +32,17 @@
 ![img](https://i.imgur.com/rJOVLZ6.png)
 
 **Open the folder to the repository and we need to initialize/update the submodules:**  
-![img](https://i.imgur.com/CJW5f0A.png)   
+![img](https://i.imgur.com/CJW5f0A.png)
+![img](https://i.imgur.com/3o39KrY.png)
+![img](https://i.imgur.com/G7WGAVV.png)   
+
 [Gif](https://i.imgur.com/88qDJsu.gif)
 
 **From here go to the guides folder by pressing file->open folder at and the editor should appear in the following state:**   
-![guides folder](https://i.imgur.com/4VWdJr2.gif)
+![img](https://i.imgur.com/qGWQUmJ.png)   
+**Don't forget to allow configuration:**  
+![img](https://i.imgur.com/8I5vEx8.png) 
+[Gif](https://i.imgur.com/4VWdJr2.gif)
 
 **Set your build target, and then build:**   
 ![building](https://i.imgur.com/Xua4T54.gif)
