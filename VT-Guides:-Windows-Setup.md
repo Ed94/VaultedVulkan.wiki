@@ -1,3 +1,7 @@
+# Programs to download and install
+
+## Scoop
+
 **In order to make installing the dependencies easy, [Scoop](https://scoop.sh/) will be used to acquire cmake.**
 
 **Head on to [scoop.sh](https://scoop.sh/) and navigate to the bottom of the page where install instructions for scoop are located:**   
@@ -15,7 +19,9 @@
 ![scoopbuckets](https://i.imgur.com/Jy76erf.png)
 ![scoop vscode](https://i.imgur.com/mrxT8mh.png)
 
-#### Visual Studio Code Setup
+### Visual Studio Code Setup
+
+## Extensions
 
 **Open visual studio code and navigate to the extensions view:**   
 ![img](https://i.imgur.com/YZ1l7Bo.png)  
@@ -31,6 +37,8 @@
 **A C/C++ compiler will be needed:**   
 ![img](https://i.imgur.com/Ou1mOuj.png)
 
+## Repository cloning
+
 **Clone the vaulted thermals repository (https://github.com/Ed94/VaultedThermals) within vs code.**   
 ![img clone](https://i.imgur.com/JDtyDvu.png)   
 ![img](https://i.imgur.com/rJOVLZ6.png)
@@ -44,9 +52,12 @@
 
 [Gif](https://i.imgur.com/88qDJsu.gif)
 
+## Guide folder setup and building
+
 **From here go to the guides folder by pressing file->open folder:**   
 ![img](https://i.imgur.com/qGWQUmJ.png)   
 ![img](https://i.imgur.com/enEYbK7.png)   
+
 **Don't forget to allow configuration:**  
 ![img](https://i.imgur.com/8I5vEx8.png)   
 [Gif](https://i.imgur.com/4VWdJr2.gif)
