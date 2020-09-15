@@ -1,5 +1,18 @@
-# Programs to download and install
+# Table of Contents
 
+- [Programs-to-Install](#Programs-to-Install)
+  * [Scoop](#Scoop)
+- [Visual-Studio Code Setup](#Visual Studio Code Setup)
+  * [Sub-heading](#sub-heading-1)
+    + [Sub-sub-heading](#sub-sub-heading-1)
+- [Heading](#heading-2)
+  * [Sub-heading](#sub-heading-2)
+    + [Sub-sub-heading](#sub-sub-heading-2)
+
+<!-- toc -->
+
+# Programs-to-Install
+ 
 ## Scoop
 
 **In order to make installing the dependencies easy, [Scoop](https://scoop.sh/) will be used to acquire cmake.**
@@ -19,7 +32,7 @@
 ![scoopbuckets](https://i.imgur.com/Jy76erf.png)
 ![scoop vscode](https://i.imgur.com/mrxT8mh.png)
 
-### Visual Studio Code Setup
+# Visual Studio Code Setup
 
 ## Extensions
 
