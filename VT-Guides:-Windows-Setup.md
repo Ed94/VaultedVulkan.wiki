@@ -25,6 +25,11 @@
 **Now use scoop to install cmake, ninja, and vulkan:**   
 <img src="https://i.imgur.com/sYr6kol.png" alt="scoop cmake and ninja" width="1000">   
 ![img](https://i.imgur.com/bfW6S0C.png)
+**IMPORTANT: Scoop does not setup the VULKAN_SDK enviornmental path, use the following command in powershell to specify it:**   
+For User:   
+`[Environment]::SetEnvironmentVariable("VULKAN_SDK", "$env:USERPROFILE/scoop/apps/vulkan/current/", "User")`
+For System (All users):   
+`[Environment]::SetEnvironmentVariable("VULKAN_SDK", "$env:USERPROFILE/scoop/apps/vulkan/current/", "Machine")`
 
 **For visual studio go to [code.visualstudio.com](https://code.visualstudio.com/) and download/install the latest stable build, or use scoop:**   
 ![scoopbuckets](https://i.imgur.com/Jy76erf.png)
