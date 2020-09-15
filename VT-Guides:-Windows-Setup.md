@@ -35,9 +35,11 @@
 ![img clone](https://i.imgur.com/JDtyDvu.png)   
 ![img](https://i.imgur.com/rJOVLZ6.png)
 
-**Open the folder to the repository and we need to initialize/update the submodules:**  
+**Open the folder to the repository:**  
 ![img](https://i.imgur.com/CJW5f0A.png)   
 ![img](https://i.imgur.com/3o39KrY.png)   
+
+**We also need to initialize the submodules (cloning the repo does not clone them):**    
 ![img](https://i.imgur.com/G7WGAVV.png)   
 
 [Gif](https://i.imgur.com/88qDJsu.gif)
