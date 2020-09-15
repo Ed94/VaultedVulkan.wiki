@@ -2,12 +2,10 @@
 
 - [Programs-to-Install](#Programs-to-Install)
   * [Scoop](#Scoop)
-- [Visual-Studio Code Setup](#Visual Studio Code Setup)
-  * [Sub-heading](#sub-heading-1)
-    + [Sub-sub-heading](#sub-sub-heading-1)
-- [Heading](#heading-2)
-  * [Sub-heading](#sub-heading-2)
-    + [Sub-sub-heading](#sub-sub-heading-2)
+- [Visual-Studio-Code-Setup](#Visual-Studio-Code-Setup)
+  * [Extensions](#Extensions)
+  * [Repository-cloning](#Repository-cloning)
+  * [Guide-folder-setup-and-building](#Guide-folder-setup-and-building)
 
 <!-- toc -->
 
@@ -32,7 +30,7 @@
 ![scoopbuckets](https://i.imgur.com/Jy76erf.png)
 ![scoop vscode](https://i.imgur.com/mrxT8mh.png)
 
-# Visual Studio Code Setup
+# Visual-Studio-Code-Setup
 
 ## Extensions
 
@@ -50,7 +48,7 @@
 **A C/C++ compiler will be needed:**   
 ![img](https://i.imgur.com/Ou1mOuj.png)
 
-## Repository cloning
+## Repository-cloning
 
 **Clone the vaulted thermals repository (https://github.com/Ed94/VaultedThermals) within vs code.**   
 ![img clone](https://i.imgur.com/JDtyDvu.png)   
@@ -65,7 +63,7 @@
 
 [Gif](https://i.imgur.com/88qDJsu.gif)
 
-## Guide folder setup and building
+## Guide-folder-setup-and-building
 
 **From here go to the guides folder by pressing file->open folder:**   
 ![img](https://i.imgur.com/qGWQUmJ.png)   
