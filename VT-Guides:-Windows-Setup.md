@@ -30,6 +30,7 @@ For User:
 `[Environment]::SetEnvironmentVariable("VULKAN_SDK", "$env:USERPROFILE/scoop/apps/vulkan/current/", "User")`
 For System (All users):   
 `[Environment]::SetEnvironmentVariable("VULKAN_SDK", "$env:USERPROFILE/scoop/apps/vulkan/current/", "Machine")`
+![img](https://i.imgur.com/BqGLDQX.png)
 
 **For visual studio go to [code.visualstudio.com](https://code.visualstudio.com/) and download/install the latest stable build, or use scoop:**   
 ![scoopbuckets](https://i.imgur.com/Jy76erf.png)
