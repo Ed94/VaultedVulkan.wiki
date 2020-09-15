@@ -28,6 +28,9 @@
 **If you want to use git from vs code, add the following extension:**   
 ![vscode git](https://i.imgur.com/bB3VD8E.gif)
 
+**A C/C++ compiler will be needed:**   
+![img](https://i.imgur.com/Ou1mOuj.png)
+
 **Clone the vaulted thermals repository (https://github.com/Ed94/VaultedThermals) within vs code.**   
 ![img clone](https://i.imgur.com/JDtyDvu.png)   
 ![img](https://i.imgur.com/rJOVLZ6.png)
