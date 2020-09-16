@@ -162,3 +162,13 @@ But... there are occasions that some machine will not have the latest vulkan so 
 
 Simply use it in the following way now to populate desiredLayers a validation layer:   
 ![img](https://i.imgur.com/D7SDUKC.png)
+
+Next we'll need to setup the desiredExtensions to have DebugUtility specified:   
+```cpp
+std::vector<const char*> desiredExtensions =
+{
+    InstanceExt::DebugUtility   // Enables debugging features.
+};
+```
+This provides the necessary extension to setup our debug messenger.
+
