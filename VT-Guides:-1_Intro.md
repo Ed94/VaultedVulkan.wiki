@@ -58,4 +58,13 @@ Go ahead and fill in the wdesc:
 ![img](https://i.imgur.com/9vHInNf.png)
 
 Next for the purposes of these guides, the entire execution from now on will be wrapped in a C++ try-catch:   
-[img](https://i.imgur.com/O9xrE0z.png)
+![img](https://i.imgur.com/O9xrE0z.png)
+
+Now within the try block, create the window and provide it the wdesc, and eventqueue objects:   
+![img](https://i.imgur.com/86mPYdf.png)   
+The create function will return if the window creation succeed so wrap it in an if else as well.
+
+The rest of the code is the engine loop that currently only updates on events and detects when a window should close:   
+![img](https://i.imgur.com/tdUT8fS.png)
+
+That is it! This is Everything required before getting our hands dirty. Next guide is completing a Vulkan application handshake.
