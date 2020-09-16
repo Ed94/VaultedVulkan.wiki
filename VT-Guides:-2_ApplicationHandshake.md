@@ -5,3 +5,15 @@ Goes over setting up our skeleton for a rendering backend with Vulkan using a cl
 ## Our Implementation Canvas: Renderer Hpp/Cpp and the VKGPU
 
 In your UserSpace, create two new files: Renderer.hpp, and Renderer.cpp. We'll be setting up our skeleton for the bulk of the code the rest of the guides will use.
+![gif](https://i.imgur.com/UF0km45.gif)
+
+Add the Utils and VT header to the top of Renderer.hpp
+```cpp
+#pragma once
+
+// Utils
+#include "Utils.hpp"
+
+// VT
+#include "VaultedThermals.hpp"
+```### 
