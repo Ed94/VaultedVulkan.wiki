@@ -38,3 +38,21 @@ If you run the project now you should see your log pop up to the side with your 
 ![img](https://i.imgur.com/O1ATSca.png)
 
 Once we get through this guide, you will have a console open, however this log can your fallback just in case the program fails.
+
+## xmain
+
+CrossWindow abstracts away the platform dependent entrypoint for you instead of the platform compiler itself (if you had set it up as a console application). It achieves this by generating a platform dependent entrypoint and then calling xmain from there.
+
+The implementation can be found in its main directory:
+![img](https://i.imgur.com/dzAsDkD.png)
+
+## Creating a window
+
+Now to get a window up and running right, three objects are required:   
+![img](https://i.imgur.com/bB4gWvo.png)   
+- `xwin::EventQueue`: Handles the window's events.
+- `xwin::WindowDesc`: Defines the window creation parameters.
+- `xwin::Window`: Represents the window object.
+
+
+
