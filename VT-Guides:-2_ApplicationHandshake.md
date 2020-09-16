@@ -249,3 +249,49 @@ if (returnCode != EResult::Success) throw std::runtime_error("Failed to create t
 
 LOG("Debug messenger created!");
 ```
+
+Now with our application instance created, lets populate information regarding the physical graphical devices on the machine.
+```cpp
+// Populating physical devices...
+
+std::vector<PhysicalDevice> physicalDevices;
+
+returnCode = appVk.GetAvailablePhysicalDevices(physicalDevices);
+
+if (returnCode != EResult::Success) throw std::runtime_error("Failed to get any physical devices.");
+
+LOG("\nSupported physical devices aquired:");
+```
+
+```cpp
+std::stringstream gpuHandle;
+
+// Cycle through the gpu listing and populate/print out some information.
+for (auto& physicalDevice : physicalDevices)
+{
+    gpus.push_back( PhysicalGPU(physicalDevice, installedLayerAndExtensions) );
+
+    // Populate information
+
+    auto& gpu = gpus.back();
+
+    returnCode = EResult::Incomplete;
+
+    for (auto& layerAndExtensions : gpu.LayersAndExtensions)
+    {
+        physicalDevice.GetAvailableExtensions(layerAndExtensions.Layer.Name, layerAndExtensions.Extensions);
+    }
+
+    gpu.QueueFamilyProperties = physicalDevice.GetAvailableQueueFamilies();
+
+    // Log info
+
+    gpuHandle.str(std::string());
+
+    gpuHandle << physicalDevice;
+
+    LOG(physicalDevice.GetProperties().Name + std::string(" Handle: ") + gpuHandle.str() + std::string("\n"));
+}
+
+LOG("Vulkan application handshake complete!");
+```
