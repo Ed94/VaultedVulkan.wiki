@@ -296,3 +296,13 @@ for (auto& physicalDevice : physicalDevices)
 
 LOG("Vulkan application handshake complete!");
 ```
+
+With that the Vulkan API handshake is complete. However we still need to make sure the objects are properly destroyed:
+```cpp
+void VKGPU::CeaseCommunication()
+{
+    messenger.Destroy();
+
+    appVk.Destroy();
+}
+```
