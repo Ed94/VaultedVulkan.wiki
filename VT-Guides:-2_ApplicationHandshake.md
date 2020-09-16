@@ -69,6 +69,10 @@ namespace Backend
 
 Lets break this down:
 
-VKGPU() will call StartCommunication() and ~VKGPU will call CeaseCommunication() for now.
+`VKGPU()` will call `StartCommunication()` and `~VKGPU()` will call `CeaseCommunication(`) for now.
 
-AppInstance is the equivalent to vkInstance from Vulkan. It acts as a representative of the application for Vulkan.
+appVk : AppInstance is the equivalent to vkInstance from Vulkan. It acts as a representative of the application for Vulkan.
+
+PhysicalGPU and its members contain information regarding the actual physical GPUs on the machine. We'll need one of these (you most likely only have one unless your machine has an intergrated GPU) later to engage one of these with a logical interface later.
+
+messenger : DebugUtils::Messenger will be setup using the Vulkan Layers (specifically with validation layers) to be able to get a feed from the Vulkan API on how things are going with our requested execution within its scope.
