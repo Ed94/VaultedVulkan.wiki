@@ -211,3 +211,25 @@ messengerInfo.Type     .Set(EMessageType::General, EMessageType::Validation, EMe
 messengerInfo.UserCallback = GetVTAPI_Call(DebugCallback);
 		             // A debug callback must follow the vulkan calling convention.
 ```
+
+Now for that DebugCallback, this is a user defined function for the Vulkan API and gets called by the validation layers.
+
+Here is the one I'm providing:
+```cpp
+using Messenger = DebugUtils::Messenger;
+
+Bool DebugCallback
+(
+          Messenger::ServerityFlags  _messageServerity, 
+          Messenger::TypeFlags       /*_messageType*/ ,
+    const Messenger::CallbackData    _callbackData    , 
+          void*                      /*_userData*/
+)
+{
+    using EServerity = Messenger::EServerity;
+
+    LOG(_callbackData.Message);
+
+    return EBool::True;
+}
+```
