@@ -54,5 +54,8 @@ Now to get a window up and running right, three objects are required:
 - `xwin::WindowDesc`: Defines the window creation parameters.
 - `xwin::Window`: Represents the window object.
 
+Go ahead and fill in the wdesc:   
+![img](https://i.imgur.com/9vHInNf.png)
 
-
+Next for the purposes of these guides, the entire execution from now on will be wrapped in a C++ try-catch:   
+[img](https://i.imgur.com/O9xrE0z.png)
