@@ -21,6 +21,8 @@ While completing this guide, use the [UserSpace](NeedsLink] to follow along. The
 **Now as with all the other guides its good to test to make sure that the guides source builds and runs on your machine so go ahead and do that:**   
 ![gif](https://i.imgur.com/8clt5Xh.gif)
 
+(You can close the application with ALT-F4)
+
 **You may notice on your directory viewer that a new log file has been dropped:**   
 ![img](https://i.imgur.com/AK4rT3K.png)
 
@@ -67,4 +69,4 @@ The create function will return if the window creation succeed so wrap it in an 
 The rest of the code is the engine loop that currently only updates on events and detects when a window should close:   
 ![img](https://i.imgur.com/tdUT8fS.png)
 
-That is it! This is Everything required before getting our hands dirty. Next guide is completing a Vulkan application handshake.
+This is Everything required before getting our hands dirty. Next guide is completing a Vulkan application handshake.
