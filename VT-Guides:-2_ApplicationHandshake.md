@@ -172,3 +172,42 @@ std::vector<const char*> desiredExtensions =
 ```
 This provides the necessary extension to setup our debug messenger.
 
+With those set, the Vulkan object infos need to be setup for creating the application instance and debug messenger.
+
+The first is the application info for the application instance, it provides general information for the Vulkan API and what version of Vulkan to use.
+```cpp
+AppInstance::AppInfo appInfo;
+
+appInfo.AppName       = "VT Seed GPU"       ;
+appInfo.AppVersion    = MakeVersion(0, 1, 0);
+appInfo.EngineName    = "VT Seed Engine"    ;
+appInfo.EngineVersion = MakeVersion(0, 1, 0);
+appInfo.API_Version   = EAPI_Version::_1_0  
+```
+Next is the application instance's create info. This struct has the parameters for the object creation. There are create info's for all Vulkan objects that are not allocated in Pools.
+```cpp
+AppInstance::CreateInfo info;
+
+info.AppInfo = &appInfo;
+
+info.EnabledExtensionCount = static_cast<uint32>(desiredExtensions.size());
+info.EnabledExtensionNames = desiredExtensions.data();
+
+info.EnabledLayerCount = static_cast<uint32>(desiredLayers.size());
+info.EnabledLayerNames = desiredLayers.data();
+```
+
+For the debug messenger's create info:
+```cpp
+// Were going to add a debug call back for vulkan related validation logs.
+Messenger::CreateInfo messengerInfo;
+
+using EServerity   = Messenger::EServerity  ;
+using EMessageType = Messenger::EMessageType;
+
+messengerInfo.Serverity.Set(EServerity  ::Verbose, EServerity  ::Warning   , EServerity  ::Error      );
+messengerInfo.Type     .Set(EMessageType::General, EMessageType::Validation, EMessageType::Performance);
+
+messengerInfo.UserCallback = GetVTAPI_Call(DebugCallback);
+		             // A debug callback must follow the vulkan calling convention.
+```
