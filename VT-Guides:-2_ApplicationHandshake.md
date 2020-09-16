@@ -39,10 +39,10 @@ namespace Backend
     protected:
 
         // Initialize your Graphics API (Application/Device Handshake)
-		void StartCommunication();
+	void StartCommunication();
 
-		// Destroy the Application instance and debug messenger
-		void CeaseCommunication();
+	// Destroy the Application instance and debug messenger
+	void CeaseCommunication();
 
         // GPU Communication
 
@@ -76,3 +76,40 @@ Lets break this down:
 `PhysicalGPU` and its members contain information regarding the actual physical GPUs on the machine. We'll need one of these (you most likely only have one unless your machine has an intergrated GPU) later to engage one of these with a logical interface later.
 
 `messenger : DebugUtils::Messenger` will be setup using the Vulkan Layers (specifically with validation layers) to be able to get a feed from the Vulkan API on how things are going with our requested execution within its scope.
+
+Now in the Renderer.cpp setup the implementation skeleton:   
+```cpp
+// Parent Header
+#include "Renderer.hpp"
+
+
+
+namespace Backend
+{
+    // Utility Functions (Don't be afraid to take these with you!)
+
+    // VKGPU
+
+    VKGPU::VKGPU() : messenger(appVk)
+    {
+	StartCommunication();
+    }
+
+    VKGPU::~VKGPU()
+    {
+        CeaseCommunication();
+    }
+
+    void VKGPU::StartCommunication()
+    {
+	LOG("Preparing for GPU app handshake...");
+
+
+    }
+
+    void VKGPU::CeaseCommunication()
+    {
+
+    }
+}
+```
