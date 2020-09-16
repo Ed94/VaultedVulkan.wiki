@@ -233,3 +233,19 @@ Bool DebugCallback
     return EBool::True;
 }
 ```
+
+With the all that setup, we can now create the application instance and debug messenger:
+```cpp
+EResult 
+returnCode = appVk.Create(info);   // Create the application instance.
+
+if (returnCode != EResult::Success) throw std::runtime_error("Failed to create the vulkan application instance.");
+
+LOG("Vulkan application instance created!");
+
+returnCode = messenger.Create(messengerInfo);   // Create the messenger object.
+
+if (returnCode != EResult::Success) throw std::runtime_error("Failed to create the debug messenger.");	
+
+LOG("Debug messenger created!");
+```
