@@ -32,9 +32,7 @@ namespace Backend
 
         VKGPU();
 
-        ~VKGPU();
-
-        void Render();        
+        ~VKGPU();     
 
     protected:
 
