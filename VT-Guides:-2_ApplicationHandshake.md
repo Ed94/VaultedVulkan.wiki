@@ -16,4 +16,59 @@ Add the Utils and VT header to the top of Renderer.hpp
 
 // VT
 #include "VaultedThermals.hpp"
-```### 
+```
+
+Here is what we'll need to implement for the VKGPU:   
+```cpp
+namespace Backend
+{
+    using namespace xwin  ;
+    using namespace VT    ;
+    using namespace VT::V3;
+
+    class VKGPU
+    {
+    public:
+
+        VKGPU();
+
+        ~VKGPU();
+
+        void Render();        
+
+    protected:
+
+        // Initialize your Graphics API (Application/Device Handshake)
+		void StartCommunication();
+
+		// Destroy the Application instance and debug messenger
+		void CeaseCommunication();
+
+        // GPU Communication
+
+        AppInstance appVk;   // Represents the application in the vulkan API.
+
+        // Container for physical gpu information.
+        struct PhysicalGPU
+        {
+            PhysicalGPU(PhysicalDevice& _physicalDevice, std::vector<LayerAndExtensionProperties>& _properties):
+                PhysicalDevice(_physicalDevice), LayersAndExtensions(_properties)
+            {}
+
+            V3::PhysicalDevice                       PhysicalDevice       ;
+            std::vector<LayerAndExtensionProperties> LayersAndExtensions  ;
+            std::vector<QueueFamilyProperties>       QueueFamilyProperties;
+        };
+
+        std::vector<PhysicalGPU> gpus;   // Listing of all physical gpus.
+
+        DebugUtils::Messenger messenger;   // Debug messenger used for vulkan logging.
+    };
+}
+```
+
+Lets break this down:
+
+VKGPU() will call StartCommunication() and ~VKGPU will call CeaseCommunication() for now.
+
+AppInstance is the equivalent to vkInstance from Vulkan. It acts as a representative of the application for Vulkan.
