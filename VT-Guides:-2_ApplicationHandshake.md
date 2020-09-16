@@ -140,3 +140,6 @@ void VKGPU::StartCommunication()
     }
 }
 ```
+Now had over to main.cpp and add VKGPU to the execution:   
+![img](https://i.imgur.com/tPFAarS.png)
+
