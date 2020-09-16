@@ -263,6 +263,7 @@ if (returnCode != EResult::Success) throw std::runtime_error("Failed to get any 
 LOG("\nSupported physical devices aquired:");
 ```
 
+Last lets use those physical devices to populate our gpu listing information.
 ```cpp
 std::stringstream gpuHandle;
 
