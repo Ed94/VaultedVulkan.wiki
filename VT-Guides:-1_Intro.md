@@ -24,12 +24,12 @@ While completing this guide, use the [UserSpace](NeedsLink] to follow along. The
 **You may notice on your directory viewer that a new log file has been dropped:**   
 ![img](https://i.imgur.com/AK4rT3K.png)
 
-The Utils library provides a Logger that will log to console and to a file with the time of the LOG function being called for the first time.
-
-Go ahead and include it right after cross window:
-![img](https://i.imgur.com/QvHD9hg.png)
+The Utils library provides a Logger that will log to console and to a file with the time of the `LOG(message)` function being called for the first time.
 
 This will be the first thing we setup in your own xmain.
+
+Go ahead and include it right after cross window:   
+![img](https://i.imgur.com/QvHD9hg.png)
 
 **Open up your main.cpp now and give yourself a hello world message:**   
 ![img](https://i.imgur.com/Ug9XuFy.png)
