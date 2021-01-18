@@ -58,7 +58,7 @@ For System (All users):
 
 ## Repository-cloning
 
-**Clone the vaulted thermals repository (https://github.com/Ed94/VaultedThermals) within vs code.**   
+**Clone the vaulted thermals repository (https://github.com/Ed94/VaultedVulkan) within vs code.**   
 ![img clone](https://i.imgur.com/JDtyDvu.png)   
 ![img](https://i.imgur.com/rJOVLZ6.png)
 
