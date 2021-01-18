@@ -7,9 +7,9 @@ Eventually if I hold interest in maintaining the library in the following years,
 
 This library is not designed for use in old compilers. I have no desire to add or hold back the implementation design of the library to those standards. I will add a section to the conventions for how to to make / manage a different C++ standard (such as 03, 11, 14, etc) if anyone would like to do so (currently not done).
 
-## Namespace: VT
+## Namespace: VV
 
-There will be a macro option to use a longer namespace: VaultedThermals.
+There will be a macro option to use a longer namespace: VaultedVulkan.
 
 ## Implementation is Vaulted
 
