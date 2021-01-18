@@ -15,7 +15,7 @@ Add the Utils and VT header to the top of Renderer.hpp
 #include "Utils.hpp"
 
 // VT
-#include "VaultedThermals.hpp"
+#include "VaultedVulkan.hpp"
 ```
 
 Here is what we'll need to implement for the VKGPU:   
