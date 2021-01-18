@@ -1,11 +1,11 @@
-`Long namespace: #define VT_Option__Use_Long_Namespace`
+`Long namespace: #define VV_Option__Use_Long_Namespace`
 
 `Inlining:`
-`VT_Option__Use_Inline_Hinting`
-`VT_Option__Use_Forced_Inlining`
+`VV_Option__Use_Inline_Hinting`
+`VV_Option__Use_Forced_Inlining`
 
 `STL Exceptions (Note: right now the library does not STL exceptions but may in the future...):`
-`VT_Option__Use_STL_Exceptions`
+`VV_Option__Use_STL_Exceptions`
 
 `Defining your own containers:`
 
@@ -16,9 +16,9 @@
 
 `Vault 4 Use:`
 
-`In a cpp file, include VaultedThermals.hpp with the following way:`
+`In a cpp file, include VaultedVulkan.hpp with the following way:`
 
-`#define VT_V4_Setup_Implementation`
-`#include "VaultedThermals.hpp`
+`#define VV_V4_Setup_Implementation`
+`#include "VaultedVulkan.hpp`
 
 `This will drop into your project the necessary implementation for the instantiated`
