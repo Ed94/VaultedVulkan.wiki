@@ -12,7 +12,7 @@ Git will be used within Visual Studio Code, if that is not desired github has a 
 
 ## Installation CMake / Vulkan / Visual Studio Code
 
-[Windows](https://github.com/Ed94/VaultedThermals/wiki/VT-Guides:-WIndows-Setup)
+[Windows](https://github.com/Ed94/VaultedVulkan/wiki/VT-Guides:-WIndows-Setup)
 
 Linux 
 
