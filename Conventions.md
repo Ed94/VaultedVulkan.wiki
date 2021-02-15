@@ -24,10 +24,10 @@ Class Members:
 - Protected: lowerCamel
 - Private: lowerCamel
 
-Functions names: (Currently UpperCamel)
-(In future update)
-public: UpperCamel_Snake
-private: lowerCamel_snake
+Functions names: (Currently UpperCamel)  
+(In future update)  
+public: UpperCamel_Snake  
+private: lowerCamel_snake  
 (Where each starts with a verb and the "snake" is specifier)
 
 Function Parameter names: _lowerCamel
